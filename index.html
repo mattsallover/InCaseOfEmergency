@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ICE: In Case of Emergency</title>
+  <meta name="description" content="Critical information for emergency responders.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main id="app">
+    <section id="gate" aria-labelledby="gate-title">
+      <h1 id="gate-title">In Case of Emergency</h1>
+      <p class="subtitle">Enter SSN or DL last 4 from the card.</p>
+      <form id="gate-form" autocomplete="off" novalidate>
+        <label for="code" class="visually-hidden">4-digit code</label>
+        <input id="code" type="tel" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="••••" aria-label="4-digit code" required>
+        <button type="submit">Unlock</button>
+      </form>
+      <p id="gate-error" role="alert" aria-live="polite" class="error" hidden>Incorrect code. Try again.</p>
+      <p class="disclaimer">This page contains private medical and contact information for emergency use.</p>
+    </section>
+
+    <section id="content" hidden>
+      <header class="header">
+        <h2>Emergency Profile</h2>
+        <button id="print-btn" class="secondary">Print</button>
+      </header>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Identity</h3>
+          <ul>
+            <li><strong>Name</strong>: Your Name</li>
+            <li><strong>DOB</strong>: YYYY-MM-DD</li>
+            <li><strong>Blood Type</strong>: O+</li>
+            <li><strong>Primary Language</strong>: English</li>
+            <li><strong>Address</strong>: City, State</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Emergency Contacts</h3>
+          <ul>
+            <li><strong>Contact 1</strong>: Name — (555) 555‑1234</li>
+            <li><strong>Contact 2</strong>: Name — (555) 555‑5678</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Medical</h3>
+          <ul>
+            <li><strong>Conditions</strong>: e.g., Asthma</li>
+            <li><strong>Allergies</strong>: e.g., Penicillin</li>
+            <li><strong>Medications</strong>: e.g., Albuterol</li>
+            <li><strong>Implants/Devices</strong>: e.g., None</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Care Team</h3>
+          <ul>
+            <li><strong>Primary Care</strong>: Dr. Example — (555) 555‑0000</li>
+            <li><strong>Specialist</strong>: Dr. Example — (555) 555‑1111</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Insurance</h3>
+          <ul>
+            <li><strong>Provider</strong>: Example Health</li>
+            <li><strong>Member ID</strong>: ABC123456</li>
+            <li><strong>Group</strong>: 12345</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Home & Access</h3>
+          <ul>
+            <li><strong>Address</strong>: 123 Example St, City, ST 12345</li>
+            <li><strong>Entry Instructions</strong>: Gate on left; keypad by front door</li>
+            <li><strong>Alarm Panel</strong>: Entry hallway; Code: <em>XXXX</em></li>
+            <li><strong>Door/Garage Codes</strong>: <em>Front: XXXX</em>, <em>Garage: XXXX</em></li>
+            <li><strong>Keyholder</strong>: Pat Keyholder — (555) 555‑2222</li>
+            <li>
+              <strong>Map</strong>:
+              <a href="https://maps.google.com/?q=123%20Example%20St%2C%20City%2C%20ST%2012345" target="_blank" rel="noopener">Google</a>
+              ·
+              <a href="https://maps.apple.com/?q=123%20Example%20St%2C%20City%2C%20ST%2012345" target="_blank" rel="noopener">Apple</a>
+            </li>
+            <li><strong>Utilities Shutoffs</strong>: Water (curb box), Gas (side yard), Breaker (garage)</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Hazards & Pets</h3>
+          <ul>
+            <li><strong>Pets</strong>: Dog (Buddy) friendly; Cat (Misty) indoor; crate in laundry</li>
+            <li><strong>Hazards</strong>: Oxygen tank in bedroom closet; tools in garage</li>
+            <li><strong>Firearms</strong>: Locked safe; code with keyholder</li>
+            <li><strong>Languages on Premises</strong>: English, Spanish</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Directives</h3>
+          <ul>
+            <li><strong>Advance Directive</strong>: <a href="#" target="_blank" rel="noopener">Open</a></li>
+            <li><strong>Allergy Card</strong>: <a href="#" target="_blank" rel="noopener">Open</a></li>
+            <li><strong>Emergency Folder</strong>: <a href="#" target="_blank" rel="noopener">Open</a></li>
+          </ul>
+        </article>
+      </div>
+
+      <footer class="footer">
+        <p>For emergency responders. If found, please contact the listed emergency contacts.</p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
+
+
